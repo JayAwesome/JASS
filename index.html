@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayawesome System and Services | Babatunde Solomon Olotu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --chocolate: #26160D;
+            --gold: #D4AF37;
+            --gold-light: #F1D37E;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .gold-gradient { background: linear-gradient(135deg, #D4AF37 0%, #F1D37E 100%); }
+        .text-gold { color: #D4AF37; }
+        .bg-chocolate { background-color: #26160D; }
+        .border-gold { border-color: #D4AF37; }
+        
+        /* Circuit Pattern Background for Hero */
+        .circuit-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(212,175,55,0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 leading-relaxed">
+
+    <nav class="bg-chocolate/95 backdrop-blur-md py-4 px-6 sticky top-0 z-50 shadow-2xl border-b border-gold/20">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 gold-gradient rounded-lg flex items-center justify-center shadow-lg transform rotate-45 group hover:rotate-0 transition-transform duration-300">
+                    <span class="text-chocolate font-bold text-xl -rotate-45 group-hover:rotate-0 transition-transform">J</span>
+                </div>
+                <div>
+                    <span class="block text-xl font-bold tracking-tighter text-white serif uppercase">Jayawesome</span>
+                    <span class="block text-[10px] tracking-[0.2em] text-gold uppercase font-semibold">System and Services</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-widest text-white/80">
+                <a href="#home" class="hover:text-gold transition">Home</a>
+                <a href="#services" class="hover:text-gold transition">Services</a>
+                <a href="#about" class="hover:text-gold transition">About</a>
+                <a href="tel:08039490248" class="gold-gradient text-chocolate px-6 py-2 rounded-full text-xs font-black shadow-lg hover:scale-105 transition">Connect Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="relative bg-chocolate py-24 md:py-32 overflow-hidden circuit-bg">
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <span class="inline-block px-4 py-1 border border-gold text-gold rounded-full text-xs font-bold mb-6 tracking-[0.3em] uppercase animate-pulse">
+                Business Reg No: 2920198
+            </span>
+            <h1 class="text-5xl md:text-7xl serif text-white mb-6 leading-tight">
+                Where <span class="text-gold italic">Intelligence</span> <br> Meets <span class="relative inline-block">Architecture.<span class="absolute bottom-2 left-0 w-full h-1 bg-gold/30"></span></span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-stone-400 text-lg mb-10 leading-relaxed">
+                Led by <strong>Babatunde Solomon Olotu</strong>, we provide high-end IT consulting, network infrastructure, and data-driven systems tailored for construction, media, and corporate sectors in Jos.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="gold-gradient text-chocolate px-10 py-4 rounded-xl font-bold text-lg hover:shadow-[0_0_30px_rgba(212,175,55,0.4)] transition-all">What We Do</a>
+                <a href="#about" class="border-2 border-gold/40 text-gold px-10 py-4 rounded-xl font-bold text-lg hover:bg-gold hover:text-chocolate transition-all">Our Story</a>
+            </div>
+        </div>
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-gold/10 rounded-full blur-[120px]"></div>
+    </header>
+
+    <section id="services" class="py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <h2 class="text-4xl serif font-bold mb-4">Core Expertise</h2>
+                    <p class="text-stone-500 uppercase tracking-widest text-sm">Professional services backed by a decade of experience</p>
+                </div>
+                <div class="h-[2px] flex-grow bg-stone-200 ml-6 mb-3 hidden md:block"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-10 bg-white border border-stone-100 rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-14 h-14 bg-stone-100 text-gold rounded-2xl flex items-center justify-center mb-8">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 serif">IT Infrastructure</h3>
+                    <ul class="text-stone-600 space-y-3">
+                        <li class="flex items-start gap-2"><span>•</span> Network Administration & Setup</li>
+                        <li class="flex items-start gap-2"><span>•</span> Hardware Maintenance</li>
+                        <li class="flex items-start gap-2"><span>•</span> Tech Procurement & Supply</li>
+                    </ul>
+                </div>
+
+                <div class="p-10 bg-chocolate text-white rounded-3xl shadow-2xl transform scale-105 z-10">
+                    <div class="w-14 h-14 bg-gold/20 text-gold rounded-2xl flex items-center justify-center mb-8">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 serif text-gold">Development & Data</h3>
+                    <ul class="text-stone-400 space-y-3">
+                        <li class="flex items-start gap-2"><span class="text-gold">•</span> Full-Stack Web Development</li>
+                        <li class="flex items-start gap-2"><span class="text-gold">•</span> Data Analysis (Python/SQL)</li>
+                        <li class="flex items-start gap-2"><span class="text-gold">•</span> Admin & Security Management</li>
+                    </ul>
+                </div>
+
+                <div class="p-10 bg-white border border-stone-100 rounded-3xl shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-14 h-14 bg-stone-100 text-gold rounded-2xl flex items-center justify-center mb-8">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 serif">Media & Content</h3>
+                    <ul class="text-stone-600 space-y-3">
+                        <li class="flex items-start gap-2"><span>•</span> Professional Video Editing</li>
+                        <li class="flex items-start gap-2"><span>•</span> Radio Jingle Production</li>
+                        <li class="flex items-start gap-2"><span>•</span> Media Technical Advisory</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-stone-100 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -top-10 -right-10 bg-gold text-chocolate w-32 h-32 rounded-full flex flex-col items-center justify-center shadow-2xl z-20">
+                        <span class="text-3xl font-black">10+</span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest">Years Exp.</span>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border-8 border-white">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=800" alt="Tech Excellence" class="w-full h-[500px] object-cover">
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-4xl serif font-bold mb-8">Building the Future of <br><span class="text-gold">Jos Tech Landscape</span></h2>
+                    <div class="space-y-6 text-stone-700 text-lg">
+                        <p>
+                            At <strong>Jayawesome System and Services</strong>, we believe that technology should be an asset, not a burden. Founded by <strong>Babatunde Solomon Olotu</strong>, our firm brings together a decade of technical mastery across multiple industries.
+                        </p>
+                        <p>
+                            From managing complex network infrastructures for construction giants to analyzing data for strategic growth, we provide the technical bridge that connects your vision to reality. Our registration (BN 2920198) is a testament to our commitment to professional standards in Nigeria.
+                        </p>
+                    </div>
+                    <div class="mt-10 grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-white rounded-xl shadow-sm border-l-4 border-gold">
+                            <p class="font-bold text-chocolate italic">"Integrity in Supply"</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-xl shadow-sm border-l-4 border-gold">
+                            <p class="font-bold text-chocolate italic">"Precision in Dev"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-chocolate text-white pt-24 pb-12 overflow-hidden relative">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 mb-20">
+                <div>
+                    <h2 class="text-5xl serif gold-text mb-8">Reach Out.</h2>
+                    <p class="text-stone-400 mb-10 text-xl max-w-md">Let's discuss how Jayawesome can optimize your current systems or build your next big idea.</p>
+                    
+                    <div class="space-y-6 text-lg">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center text-gold">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                            </div>
+                            <p>No. 20 Galadima Street, off Mandon Drive, ECWA Staff, Faringada, Jos, Plateau State.</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center text-gold">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                            </div>
+                            <p>jayawesomest@gmail.com</p>
+                        </div>
+                        <div class="flex items-center gap-4 text-gold font-bold">
+                            <div class="w-12 h-12 rounded-full bg-gold/10 flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
+                            </div>
+                            <p>08039490248 | 07010638511</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 p-10 rounded-3xl border border-white/10 relative">
+                    <h3 class="text-2xl serif mb-6">Send a Message</h3>
+                    <form action="mailto:jayawesomest@gmail.com" method="post" enctype="text/plain" class="space-y-4">
+                        <input type="text" placeholder="Your Name" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 focus:outline-none focus:border-gold transition">
+                        <input type="email" placeholder="Email Address" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 focus:outline-none focus:border-gold transition">
+                        <textarea placeholder="How can we help?" rows="4" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 focus:outline-none focus:border-gold transition"></textarea>
+                        <button class="w-full gold-gradient text-chocolate font-bold py-4 rounded-xl shadow-lg hover:shadow-gold/20 transition-all">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-stone-500 text-sm">© 2026 Jayawesome System and Services. Registered in Nigeria (BN 2920198).</p>
+                <div class="flex gap-6 text-stone-500 text-xs uppercase tracking-widest font-bold">
+                    <a href="https://www.linkedin.com/in/babatundeolotu/" class="hover:text-gold transition">LinkedIn</a>
+                    <a href="#" class="hover:text-gold transition">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer
+
+</body>
+</html>
